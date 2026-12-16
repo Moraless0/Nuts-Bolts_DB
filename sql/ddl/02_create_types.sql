@@ -10,3 +10,9 @@ CREATE TYPE tipo_vehiculo AS ENUM (
     'Deportivo',
     'Minivan'
 );
+
+CREATE TYPE tipo_alimentacion AS ENUM (
+    'Gasolina',
+    'Diésel',
+    'Eléctrico'
+);
