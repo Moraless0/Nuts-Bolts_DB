@@ -4,7 +4,8 @@ CREATE TABLE usuario(
     apellido VARCHAR(100) NOT NULL,
     dpi VARCHAR(13) UNIQUE NOT NULL,
     correo VARCHAR(100) UNIQUE NOT NULL,
-    activo BOOLEAN NOT NULL DEFAULT true,
+    rol rol NOT NULL,
+    activo BOOLEAN NOT NULL DEFAULT TRUE    
 );
 
 CREATE TABLE vehiculo(
