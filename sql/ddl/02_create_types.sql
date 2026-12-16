@@ -3,3 +3,10 @@ CREATE TYPE rol AS ENUM (
     'Cliente',
     'Administrador'
 );
+
+CREATE TYPE tipo_vehiculo AS ENUM (
+    'Sedán',
+    'Pickup',
+    'Deportivo',
+    'Minivan'
+);
