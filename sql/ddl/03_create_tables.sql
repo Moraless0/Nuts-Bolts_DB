@@ -14,7 +14,7 @@ CREATE TABLE vehiculo(
     tipo_vehiculo tipo_vehiculo NOT NULL,
     tipo_alimentacion tipo_alimentacion NOT NULL,
     vin VARCHAR(17) NOT NULL UNIQUE,
-    modelo SMALLINT CHECK(modelo BETWEEN 2014 AND EXTRACT(YEAR FROM NOW()))
+    modelo SMALLINT CHECK(modelo BETWEEN 2014 AND EXTRACT(YEAR FROM NOW())),
     observaciones TEXT[]
 );
 
